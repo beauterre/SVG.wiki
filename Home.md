@@ -1,10 +1,10 @@
 ## Welkom op de "Everything you wanted to know about SVG wiki"!
 
-| Klaagmuur      | Lof         | 
+| Klaagmuur      | Huishoudelijk | Lof         | 
 | ------------- |:-------------:|
-| [Klaagmuur](klaagmuur)     | [Complimenten](complimenten) |
+| [Klaagmuur](klaagmuur)     | [Zakelijke feedback](huishoudelijk) | [Complimenten](complimenten) |
 
-[Zakelijke feedback](huishoudelijk)
+
 
 
 
