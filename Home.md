@@ -4,6 +4,9 @@
 | ------------- |:-------------:|-------------:|
 | [Klaagmuur](klaagmuur)     | [Zakelijke feedback](huishoudelijk) | [Complimenten](complimenten) |
 
+## Je eigen cursus schrijven?
+Ik nodig je van harte uit om een eigen cursus te schrijven, volg dan de "[Hoe schrijf ik een cursus](zelf-github-cursus-maken)" tips!
+
 
 
 
