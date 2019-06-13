@@ -1,0 +1,1 @@
+* Was handiger als ik dit eerder al wist hoefde ik niet alles uittezoeken hoe ik svg’s maak (anoniem)
